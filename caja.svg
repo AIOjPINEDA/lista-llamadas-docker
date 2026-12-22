@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" role="img" aria-labelledby="t d" font-family="Arial, sans-serif">
+  <title id="t">Receta, imagen y contenedor</title>
+  <desc id="d">La receta (Dockerfile) se construye y da una imagen, que no cambia. Cada vez que se usa la imagen nace un contenedor, que se tira al terminar. Las citas entran al usarlo y nunca van dentro de la imagen.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect width="1280" height="500" fill="#fff"/>
+  <g font-family="Century Gothic, Futura, Jost, sans-serif" font-size="30" font-weight="700">
+    <text x="40" y="56">1. Receta</text><text x="490" y="56">2. Imagen</text><text x="940" y="56">3. Contenedor</text>
+  </g>
+  <g font-size="19" fill="#5A6770">
+    <text x="40" y="88">Las instrucciones escritas</text><text x="490" y="88">La caja preparada: no cambia</text><text x="940" y="88">La caja en marcha: se usa y se tira</text>
+  </g>
+  <rect x="40" y="112" width="300" height="250" fill="#fff" stroke="#000" stroke-width="2"/>
+  <g font-size="20">
+    <text x="60" y="148" font-family="Courier New, monospace" font-weight="700">Dockerfile</text>
+    <text x="60" y="196">De qué Python parte</text><text x="60" y="236">Qué librerías instala</text><text x="60" y="276">Qué ficheros copia</text><text x="60" y="316">Qué arranca</text>
+  </g>
+  <path d="M352 236H476" stroke="#000" stroke-width="3" marker-end="url(#a)"/>
+  <text x="414" y="220" text-anchor="middle" font-size="18" font-family="Courier New, monospace">build</text>
+  <rect x="490" y="112" width="300" height="250"/>
+  <g font-size="20" fill="#fff">
+    <text x="510" y="148" font-family="Courier New, monospace" font-weight="700">lista-llamadas</text>
+    <text x="510" y="196">Python 3.14</text><text x="510" y="236">Librerías, con su versión</text><text x="510" y="276">lista.py</text><text x="510" y="316">modelo.joblib</text>
+  </g>
+  <path d="M802 170H926" stroke="#000" stroke-width="3" marker-end="url(#a)"/><path d="M802 304H926" stroke="#000" stroke-width="3" marker-end="url(#a)"/>
+  <text x="864" y="154" text-anchor="middle" font-size="18" font-family="Courier New, monospace">run</text><text x="864" y="288" text-anchor="middle" font-size="18" font-family="Courier New, monospace">run</text>
+  <g fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="7 5"><rect x="940" y="112" width="300" height="116"/><rect x="940" y="246" width="300" height="116"/></g>
+  <g font-size="20"><text x="960" y="148" font-weight="700">El lunes</text><text x="960" y="182">La lista del lunes</text><text x="960" y="282" font-weight="700">El martes</text><text x="960" y="316">La lista del martes</text></g>
+  <rect x="940" y="420" width="300" height="56" fill="#0500E6"/>
+  <text x="960" y="455" font-size="20" font-weight="700" fill="#fff">Las citas de cada día</text>
+  <path d="M1090 418V374" stroke="#0500E6" stroke-width="3"/><path d="M1080 380L1090 364L1100 380z" fill="#0500E6"/>
+  <text x="920" y="455" text-anchor="end" font-size="20">Entran al usarla. Nunca van dentro de la imagen.</text>
+</svg>
