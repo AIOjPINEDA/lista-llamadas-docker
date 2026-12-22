@@ -1,16 +1,16 @@
-# Qué debe llevar la caja
+# Qué debe llevar la imagen
 
-Escríbelo con tus palabras, **sin IA** y antes de abrir el copiloto.
+Escríbelo con tus palabras, **sin IA**. Todo está en el `README` y en los ficheros de la carpeta.
 
-1. ¿Qué Python hace falta, y en qué versión? (Mira la orden 0 del `README`)
-
-→ 
-
-2. ¿De qué fichero salen las librerías y sus versiones?
+1. ¿De qué Python partimos?
 
 → 
 
-3. ¿Qué dos ficheros necesita el programa para funcionar?
+2. ¿Qué librerías hay que instalar, y en qué fichero están?
+
+→ 
+
+3. ¿Qué ficheros necesita el programa para funcionar? Mira `lista.py`.
 
 → 
 
@@ -18,6 +18,6 @@ Escríbelo con tus palabras, **sin IA** y antes de abrir el copiloto.
 
 → 
 
-5. ¿Qué se arranca al ponerla en marcha? (Este programa se arranca con `streamlit run lista.py`)
+5. ¿Qué se arranca al ponerla en marcha?
 
 → 
